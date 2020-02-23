@@ -1,5 +1,5 @@
 # web-tests-cypress
-This project is written in Javascript using Cypress and Applitools eyes.
+This project is a hybrid end to end and component test Automation framework for the Frontend written in Javascript using Cypress and docker.
 
 ## Task Given
 
@@ -9,19 +9,9 @@ I want to be able to add an “ANZ (NZ)” bank account inside any Xero Organisa
 
 ## Soulution:
 
-### **What**
-
-
-
-> These are my highest priority tests.
-
-### **How**
-
 I have choosen to use **[Cypress](https://www.cypress.io/)** to write these tests. 
 
-### **Why**
-
- #### Cypress
+### Why Cypress 
 
 * Cypress is a next generation front end testing tool built for the modern web.
 * Cypress makes it simple to , 
@@ -34,48 +24,49 @@ Cypress is most often compared to Selenium; however Cypress is both fundamentall
 
 > [more info here](https://docs.cypress.io/guides/overview/why-cypress.html#In-a-nutshell)
 
-## Set Up Your Development Environment
+## How to Run the tests in this repository
+This project can be run using two different methods listed below
+- using docker
+- using cypress locally
+Feel free to use the one you prefer.
 
-## System requirements
-
-Cypress is a desktop application that is installed on your computer. The desktop application supports these operating systems:
-
-* macOS 10.9 and above (64-bit only)
-* Linux Ubuntu 12.04 and above, Fedora 21 and Debian 8 (64-bit only)
-* Windows 7 and above
-
-> [more info here](https://docs.cypress.io/guides/getting-started/installing-cypress.html#System-requirements)
-
-## Pre-requisites 
-    Follow below links and set up node and git.
-* [How to Install and Use Node.js and npm (Mac, Windows, Linux)](https://www.taniarascia.com/how-to-install-and-use-node-js-and-npm-mac-and-windows/)
->Versions I have used `node:v10.15.3` and `npm:6.4.1`. 
+### Pre-requisites & common steps for both methods
+    Follow below link and set up git.
 * [How to set up Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
-## How to Run the tests in this repository
-
-    Follow the below steps in order using a Terminal or Command prompt.
+ Once done follow the below steps in order using a Terminal or Command prompt.
 
 1. **`cd`** - navigate to a path you want to clone this framework e.g.`" Windows: cd C:\ "` or `"MAC: 'cd /Users/{username}/'"`
-
 2. **`mkdir automation`**  -  create a new directory with name automation
-
 3. **`cd automation`** - navigate to the folder named automation 
-
 4. **`git init`** - initialise empty git repo
-5. **`git clone https://github.com/methun91/web-tests-cypress.git`** - Clone this repository.
-6. **`cd web-tests-cypress`** 
-7. **`npm install`** - get all locally required dependencies under node_modules 
-> This step might take a while only during first time setup.
+5. **`git clone https://mtnmhn@bitbucket.org/mtnmhn/xero-web-test-cypress.git`** - Clone this repository.
 
-8. **`npm run e2e`** to run all the tests. You will see the tests running in chrome and the logs appearing in the console. 
+## Run cypress locally
+
+1. **`cd xero-web-tests-cypress/e2e`** 
+2. **`npm install`** - get all locally required dependencies under node_modules 
+ > This step might take a while only during first time setup.
+3. **`npm run e2e`** to run all the tests. You will see the tests running in chrome and the logs appearing in the console. 
+4. Screenshots will be automatically appearing under the `screenshot` directory if something goes wrong.
+5. Cypress can also produce vedios if you are using electron browser instead of chrome.
+6. Html reports will be generated in the folder `mochawesome-report`
+
+## Run using Docker
+
+1. **`cd xero-web-tests-cypress`** 
+2. `./run-docker-compose-prod.sh` and enter.
+ > This step might take a while only during first time setup.
+3. You will see the test log on the console.
+4. Screenshots will be automatically appearing under the `screenshot` directory if something goes wrong.
+5. Cypress can also produce vedios if you are using electron browser instead of chrome.
+6. Html reports will be generated in the folder `mochawesome-report`
+
 
 *Note:*
 
- * If you want to open cypress to manually debug stuff from the home directory use `cypress open`
+ * If you want to open cypress to manually debug stuff ,from the home directory use `./cy-open-local.sh`
   
-## Results
+*Troubleshooting:*
 
-* Screenshots will be automatically appearing under the `screenshot` directory if something goes wrong.
-* Cypress can also produce vedios if you are using electron browser instead of chrome.
-* Html reports will be generated in the folder `mochawesome-report`
+* use `chmod +x filename` if you get permission issues when running `.sh files`
