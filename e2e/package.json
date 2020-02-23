@@ -1,23 +1,20 @@
 {
-  "name": "bankfeeds-web-tests",
+  "name": "xero-web-test-cypress",
   "version": "1.0.0",
-  "description": "",
+  "description": "Cypress test framework",
   "main": "index.js",
   "scripts": {
-    "test": "npx cypress run --browser chrome",
+    "test_chrome": "npx cypress run --browser chrome",
+    "test_edge": "npx cypress run --browser edge",
     "cleanup": "rm -fr mochawesome-report",
     "merge_reports": "npx mochawesome-merge --reportDir cypress/reports/mocha > mochawesome.json",
     "generate_mochawesome_report": "npx mochawesome-report-generator mochawesome.json",
-    "e2e": "npm run cleanup; npm run test; npm run merge_reports; npm run generate_mochawesome_report"
+    "e2e": "npm run cleanup; npm run test_chrome;"
   },
   "keywords": [],
   "author": "Methun Mohan",
   "license": "ISC",
-  "dependencies": {
-    "@applitools/eyes-cypress": "^3.9.11",
-    "cypress": "^4.0.2",
-    "request": "^2.88.2"
-  },
+  "dependencies": {},
   "devDependencies": {
     "mocha": "^7.0.1",
     "mochawesome": "^4.1.0",

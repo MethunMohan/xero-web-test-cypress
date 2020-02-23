@@ -1,22 +1,18 @@
 {
     "projectId": "Methun's Assignment for bankfeeds",
-    "env": {
-        "prod": "https://login.xero.com/"
-    },
+    "pluginsFile": false,
+    "supportFile": "cypress/support",
+    "fixturesFolder": false,
     "watchForFileChanges": true,
     "defaultCommandTimeout": 40000,
     "pageLoadTimeout": 40000,
-    "chromeWebSecurity": false,
-    "eyes": {
-        "appName": "Bankfeeds",
-        "batchName": "Bankfeeds",
-        "failCypressOnDiff": false,
-        "isDisabled": true
-    },
-    
+    "chromeWebSecurity": false,    
     "reporter": "cypress-multi-reporters",
     "reporterOptions": {
       "configFile": "reporterOpts.json"
-    }
-   
+    },
+    "env":{
+            "username":"xero.qa@oolloo.org",
+            "password":"xero0xero"
+        }
 }
