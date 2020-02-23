@@ -44,6 +44,12 @@ Feel free to use the one you prefer.
 
 ## Run cypress locally
 
+*Pre-requisites*
+
+* [How to Install and Use Node.js and npm (Mac, Windows, Linux)](https://www.taniarascia.com/how-to-install-and-use-node-js-and-npm-mac-and-windows/)
+>Versions I have used `node:v10.15.3` and `npm:6.4.1`. 
+
+
 1. **`cd xero-web-test-cypress/e2e`** 
 2. **`npm install`** - get all locally required dependencies under node_modules 
  > This step might take a while only during first time setup.
@@ -53,6 +59,10 @@ Feel free to use the one you prefer.
 6. Html reports will be generated in the folder `cypress/report/mocha`.
 
 ## Run using Docker
+
+*Pre-requisites*
+
+* [How to install Docker](https://docs.docker.com/docker-for-windows/install/)
 
 1. **`cd xero-web-test-cypress`** 
 2. `./run-docker-compose-prod.sh` and enter.
