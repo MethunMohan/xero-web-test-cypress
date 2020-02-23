@@ -48,9 +48,9 @@ Feel free to use the one you prefer.
 2. **`npm install`** - get all locally required dependencies under node_modules 
  > This step might take a while only during first time setup.
 3. **`./cy-run-prod.sh`** to run all the tests. You will see the tests running in chrome and the logs appearing in the console. 
-4. Screenshots will be automatically appearing under the `screenshot` directory if something goes wrong.
-5. Cypress can also produce vedios if you are using electron browser instead of chrome.
-6. Html reports will be generated in the folder `mochawesome-report`
+4. Screenshots will be automatically appearing under the `cypress/screenshot` directory if something goes wrong.
+5. Cypress can also produce vedios which will be available under 'cypress/videos' directory.
+6. Html reports will be generated in the folder `cypress/report/mocha`.
 
 ## Run using Docker
 
@@ -58,9 +58,9 @@ Feel free to use the one you prefer.
 2. `./run-docker-compose-prod.sh` and enter.
  > This step might take a while only during first time setup.
 3. You will see the test log on the console.
-4. Screenshots will be automatically appearing under the `screenshot` directory if something goes wrong.
-5. Cypress can also produce vedios if you are using electron browser instead of chrome.
-6. Html reports will be generated in the folder `mochawesome-report`
+4. Screenshots will be automatically appearing under the `cypress/screenshot` directory if something goes wrong.
+5. Cypress can also produce vedios which will be available under 'cypress/videos' directory.
+6. Html reports will be generated in the folder `cypress/report/mocha`.
 
 
 *Note:*
