@@ -44,7 +44,7 @@ Feel free to use the one you prefer.
 
 ## Run cypress locally
 
-1. **`cd xero-web-tests-cypress/e2e`** 
+1. **`cd xero-web-test-cypress/e2e`** 
 2. **`npm install`** - get all locally required dependencies under node_modules 
  > This step might take a while only during first time setup.
 3. **`npm run e2e`** to run all the tests. You will see the tests running in chrome and the logs appearing in the console. 
@@ -54,7 +54,7 @@ Feel free to use the one you prefer.
 
 ## Run using Docker
 
-1. **`cd xero-web-tests-cypress`** 
+1. **`cd xero-web-test-cypress`** 
 2. `./run-docker-compose-prod.sh` and enter.
  > This step might take a while only during first time setup.
 3. You will see the test log on the console.
