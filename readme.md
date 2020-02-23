@@ -1,7 +1,7 @@
 # web-tests-cypress
 This project is a hybrid end to end and component test Automation framework for the Frontend written in Javascript using Cypress and docker.
 
-##Features
+## Features
 
 * Can be plugeed into any CI tools.
 * Can run Cypress tests locally and also using docker-compose. This can be extended to create component integration tests.
