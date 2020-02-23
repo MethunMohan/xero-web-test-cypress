@@ -1,0 +1,8 @@
+node_modules/
+screenshots/
+videos/
+reports/
+fixtures/
+.DS_Store
+mochawesome-report/
+mochawesome.json

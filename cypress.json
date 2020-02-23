@@ -1,0 +1,22 @@
+{
+    "projectId": "Methun's Assignment for bankfeeds",
+    "env": {
+        "prod": "https://login.xero.com/"
+    },
+    "watchForFileChanges": true,
+    "defaultCommandTimeout": 40000,
+    "pageLoadTimeout": 40000,
+    "chromeWebSecurity": false,
+    "eyes": {
+        "appName": "Bankfeeds",
+        "batchName": "Bankfeeds",
+        "failCypressOnDiff": false,
+        "isDisabled": true
+    },
+    
+    "reporter": "cypress-multi-reporters",
+    "reporterOptions": {
+      "configFile": "reporterOpts.json"
+    }
+   
+}
