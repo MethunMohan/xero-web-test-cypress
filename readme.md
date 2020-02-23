@@ -47,7 +47,7 @@ Feel free to use the one you prefer.
 1. **`cd xero-web-test-cypress/e2e`** 
 2. **`npm install`** - get all locally required dependencies under node_modules 
  > This step might take a while only during first time setup.
-3. **`npm run e2e`** to run all the tests. You will see the tests running in chrome and the logs appearing in the console. 
+3. **`./cy-run-prod.sh`** to run all the tests. You will see the tests running in chrome and the logs appearing in the console. 
 4. Screenshots will be automatically appearing under the `screenshot` directory if something goes wrong.
 5. Cypress can also produce vedios if you are using electron browser instead of chrome.
 6. Html reports will be generated in the folder `mochawesome-report`
