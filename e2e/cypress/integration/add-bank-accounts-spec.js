@@ -23,7 +23,7 @@ describe('Bank Account Tests', () => {
 
         //Act
         addBankAccountsPage.searchBank(bankName)
-        addBankAccountsPage.selectBank()
+        addBankAccountsPage.selectBank(bankName)
         addBankAccountsPage.enterAccountName(accountName)
         addBankAccountsPage.selectAccounType()
         addBankAccountsPage.enterAccountNumber(accountnumber)
@@ -40,7 +40,7 @@ describe('Bank Account Tests', () => {
 
         //Act & Assert
         addBankAccountsPage.searchBank(bankName)
-        addBankAccountsPage.selectBank()
+        addBankAccountsPage.selectBank(bankName)
 
         addBankAccountsPage.clickContinue()
         addBankAccountsPage.validateAccountNameRequired()

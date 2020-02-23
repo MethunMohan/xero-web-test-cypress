@@ -1,6 +1,15 @@
 # web-tests-cypress
 This project is a hybrid end to end and component test Automation framework for the Frontend written in Javascript using Cypress and docker.
 
+##Features
+
+* Can be plugeed into any CI tools.
+* Can run Cypress tests locally and also using docker-compose. This can be extended to create component integration tests.
+* This framework supports testing on multiple browsers. Have included support for Chrome and Edge.
+* Screenshots will automatically be available in case of failure.
+* Html reports and Videos are available.
+
+
 ## Task Given
 
 As a Xero User,
@@ -53,7 +62,7 @@ Feel free to use the one you prefer.
 1. **`cd xero-web-test-cypress/e2e`** 
 2. **`npm install`** - get all locally required dependencies under node_modules 
  > This step might take a while only during first time setup.
-3. **`./cy-run-prod.sh`** to run all the tests. You will see the tests running in chrome and the logs appearing in the console. 
+3. **`./cy-run-prod-chrome.sh`** to run all the tests in `chrome` You can also run tests in `edge` using `./cy-run-prod-edge.sh`. You will see the tests running in chrome and the logs appearing in the console. 
 4. Screenshots will be automatically appearing under the `cypress/screenshot` directory if something goes wrong.
 5. Cypress can also produce vedios which will be available under 'cypress/videos' directory.
 6. Html reports will be generated in the folder `cypress/report/mocha`.

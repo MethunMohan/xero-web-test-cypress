@@ -7,8 +7,8 @@ export function searchBank(bankName) {
     cy.get('#xui-searchfield-1018-inputEl').type(bankName)
 }
 
-export function selectBank() {
-    cy.get('#dataview-1025 > .ba-banklist--item').click()
+export function selectBank(bankName) {
+    cy.get('#dataview-1025 > .ba-banklist--item').contains(bankName).click()
 }
 
 export function enterAccountName(accountName) {
